@@ -95,6 +95,20 @@ export default function OperatorMyBatchesPage() {
       return;
     }
 
+    const nextMin = Number(editForm.minOrderKg);
+    if (!Number.isInteger(nextMin) || nextMin <= 0 || nextMin > nextTotal) {
+      toast.error(
+        "Minimum order kg must be a positive whole number not exceeding Total Kg."
+      );
+      return;
+    }
+
+    const nextHarvestDate = new Date(editForm.harvestDate);
+    if (Number.isNaN(nextHarvestDate.getTime()) || nextHarvestDate <= new Date()) {
+      toast.error("Harvest date must be a valid future date.");
+      return;
+    }
+
     setSavingEdit(true);
     try {
       await apiRequest(`/batches/${editBatch._id}`, {
@@ -483,6 +497,7 @@ export default function OperatorMyBatchesPage() {
                   </label>
                   <input
                     type="date"
+                    min={new Date(Date.now() + 86400000).toISOString().split("T")[0]}
                     value={editForm.harvestDate}
                     onChange={(e) =>
                       setEditForm((p) => ({ ...p, harvestDate: e.target.value }))

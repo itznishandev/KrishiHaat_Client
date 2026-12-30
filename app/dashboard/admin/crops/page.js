@@ -98,6 +98,10 @@ export default function AdminManageCropsPage() {
       toast.error("Please fill in name, season, and image URL.");
       return;
     }
+    if (form.description.trim().length < 10) {
+      toast.error("Please enter a short description of at least 10 characters.");
+      return;
+    }
 
     setSaving(true);
     try {
@@ -431,6 +435,7 @@ export default function AdminManageCropsPage() {
                 </label>
                 <textarea
                   rows={3}
+                  minLength={10}
                   value={form.description}
                   onChange={(e) =>
                     setForm((p) => ({ ...p, description: e.target.value }))
