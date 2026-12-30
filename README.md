@@ -2,7 +2,8 @@
 
 **KrishiHaat** is a full-stack, role-based seasonal harvest pre-order marketplace connecting verified Bangladeshi farmer cooperatives directly with city households before harvest day—eliminating 3 to 4 layers of wholesale middlemen.
 
-- **Live Application URL**: [https://krishihaat-client.vercel.app](https://krishihaat-client.vercel.app)
+- **Live Application URL**: [https://krishihaatclient.vercel.app](https://krishihaatclient.vercel.app)
+- **Live Server API URL**: [https://krishi-haat-server-seven.vercel.app](https://krishi-haat-server-seven.vercel.app)
 - **Client GitHub Repository**: [https://github.com/itznishandev/KrishiHaat_Client](https://github.com/itznishandev/KrishiHaat_Client)
 - **Server GitHub Repository**: [https://github.com/itznishandev/KrishiHaat_Server](https://github.com/itznishandev/KrishiHaat_Server)
 

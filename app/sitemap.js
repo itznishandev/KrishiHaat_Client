@@ -1,6 +1,6 @@
 export default function sitemap() {
   const baseUrl = (
-    process.env.NEXT_PUBLIC_APP_URL || "https://krishihaat-client.vercel.app"
+    process.env.NEXT_PUBLIC_APP_URL || "https://krishihaatclient.vercel.app"
   ).replace(/\/+$/, "");
 
   const now = new Date();

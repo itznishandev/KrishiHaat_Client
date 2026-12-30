@@ -1,6 +1,6 @@
 export default function robots() {
   const baseUrl =
-    process.env.NEXT_PUBLIC_APP_URL || "https://krishihaat-client.vercel.app";
+    process.env.NEXT_PUBLIC_APP_URL || "https://krishihaatclient.vercel.app";
   return {
     rules: [
       {
